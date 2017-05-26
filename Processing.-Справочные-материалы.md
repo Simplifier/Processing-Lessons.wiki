@@ -1,5 +1,3 @@
-# Processing. Справочные материалы
-
 * Примеры: `File` → `Examples`
 * Сохранение проекта: `File` → `Save` `(Ctrl+S)`
 * Создать окно шириной `width` и выcотой `height`: `size(width, height);`
