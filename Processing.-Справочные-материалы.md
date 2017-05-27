@@ -15,6 +15,7 @@
 * Серый цвет задается одним числом от 0 до 255
 * Три числа задают величину красного, зеленого и синего каналов цвета (RGB)
 * `stroke()`, `fill()` и `background()` задают: цвета обводки и заливки фигур и цвет холста, соответственно
+* `noStroke()`, `noFill()` отключают обводку и заливку
 
 ```processing
 size(480, 120); 
@@ -30,6 +31,34 @@ ellipse(228, -16, 200, 200); // Зеленый круг
 fill(0, 0, 255); // Синий 
 ellipse(268, 118, 200, 200); // Синий круг
 ```
+
+* `rectMode(int mode)` изменят точку, от которой рисуется прямоугольник (начало координат прямоугольника)
+  * CORNER стандартный режим, рисует от верхнего левого угла
+  * CORNERS считает первые два параметра rect() положением одного угла, а остальные - положением противоположного
+  * CENTER рисует прямоугольник от центра
+  * RADIUS рисует прямоугольник от центра, но считает третий и четвертый параметры rect() половинами ширины и высоты прямоугольника
+
+```processing
+rectMode(CORNER);  // Default rectMode is CORNER
+fill(255);  // Set fill to white
+rect(25, 25, 50, 50);  // Draw white rect using CORNER mode
+
+rectMode(CORNERS);  // Set rectMode to CORNERS
+fill(100);  // Set fill to gray
+rect(25, 25, 50, 50);  // Draw gray rect using CORNERS mode
+```
+![](https://processing.org/reference/images/rectMode_0.png)
+
+```processing
+rectMode(RADIUS);  // Set rectMode to RADIUS
+fill(255);  // Set fill to white
+rect(50, 50, 30, 30);  // Draw white rect using RADIUS mode
+
+rectMode(CENTER);  // Set rectMode to CENTER
+fill(100);  // Set fill to gray
+rect(50, 50, 30, 30);  // Draw gray rect using CENTER mode
+```
+![](https://processing.org/reference/images/rectMode_1.png)
  
 ### Переменные
 
@@ -168,7 +197,6 @@ if(test){
 
 * Функция `text()` выводит текст на экран
 * Функция `textAlign()` устанавливает выравнивание текста
-* Функция `rectMode()` устанавливает начало координат прямоугольника
 
 ```processing
 //myText - текст, который надо вывести на экран, 
@@ -180,12 +208,6 @@ text(String myText, int x, int y);
 //переносит начало координат 
 //текста в его центр
 textAlign(CENTER, CENTER); 
-```
-
-```processing
-//переносит начало координат 
-//прямоугольника в его центр
-rectMode(CENTER); 
 ```
 
 ### Изображения
