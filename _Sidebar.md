@@ -1,7 +1,8 @@
 # Код
 [**Переменные**](https://github.com/Simplifier/Processing-Lessons/wiki/Переменные)  
 [**Условия**](https://github.com/Simplifier/Processing-Lessons/wiki/Условия)  
-[**Форматирование кода**](https://github.com/Simplifier/Processing-Lessons/wiki/Форматирование-кода)
+[**Форматирование кода**](https://github.com/Simplifier/Processing-Lessons/wiki/Форматирование-кода)  
+[**Математика**](https://github.com/Simplifier/Processing-Lessons/wiki/Математика)
 
 # Графика
 [**Фигуры**](https://github.com/Simplifier/Processing-Lessons/wiki/Фигуры)  
