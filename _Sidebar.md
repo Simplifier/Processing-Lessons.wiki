@@ -10,6 +10,9 @@
 [**Изображения**](https://github.com/Simplifier/Processing-Lessons/wiki/Изображения)  
 [**Трансформации**](https://github.com/Simplifier/Processing-Lessons/wiki/Трансформации)  
 
+# Звук
+[**SoundFile**](https://github.com/Simplifier/Processing-Lessons/wiki/Звук)
+
 # Среда
 [**Горячие клавиши и меню**](https://github.com/Simplifier/Processing-Lessons/wiki/Горячие-клавиши-и-меню)  
 [**REPL Mode**](https://github.com/Simplifier/Processing-Lessons/wiki/REPL-Mode)
